@@ -1,0 +1,33 @@
+# サーバーファイル
+supervisord.conf
+supervisord.log
+supervisord.pid
+supervisor.sock
+webapp.log
+webapp_error.log
+
+# OSファイル
+.DS_Store
+Thumbs.db
+
+# エディターファイル
+*.swp
+*.swo
+*~
+
+# Node.js (将来使用する可能性)
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# その他
+.vscode/
+.idea/
